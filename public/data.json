@@ -1,5 +1,39 @@
 [
   {
+    "id": "infl",
+    "title": "Inflead",
+    "details": {
+      "description": "Headless website which illustrates the work and services of Inflead srl",
+      "summary": "Brand Website"
+    },
+    "date": "Jul 2024",
+    "roles": ["Architect", "Maintainer", "Front-End Web Developer"],
+    "links": [
+      {
+        "type": "web",
+        "text": "Visit Site",
+        "link": "https://www.inflead.com/"
+      }
+    ]
+  },
+    {
+    "id": "inflb2b",
+    "title": "Inflead SaaS",
+    "details": {
+      "description": "Influence Marketing Platform",
+      "summary": "SaaS"
+    },
+    "date": "Sep 2024",
+    "roles": ["Front-End Architect", "Maintainer", "Front-End Web Developer"],
+    "links": [
+      {
+        "type": "web",
+        "text": "Visit Site",
+        "link": "https://app.inflead.com/"
+      }
+    ]
+  },
+  {
     "id": "drp",
     "title": "Drop",
     "details": {
@@ -7,10 +41,7 @@
       "summary": "Brand Website"
     },
     "date": "April 2022",
-    "roles": [
-      "Maintainer",
-      "Front-End Web Developer"
-    ],
+    "roles": ["Maintainer", "Front-End Web Developer"],
     "links": [
       {
         "type": "web",
@@ -27,10 +58,7 @@
       "summary": "E-commerce Website"
     },
     "date": "Jul 2022",
-    "roles": [
-      "Maintainer",
-      "Front-End Web Developer"
-    ],
+    "roles": ["Maintainer", "Front-End Web Developer"],
     "links": [
       {
         "type": "web",
@@ -47,10 +75,7 @@
       "summary": "Marketplace"
     },
     "date": "Feb 2023",
-    "roles": [
-      "Maintainer",
-      "Front-End Web Developer"
-    ],
+    "roles": ["Maintainer", "Front-End Web Developer"],
     "links": [
       {
         "type": "web",
@@ -67,10 +92,7 @@
       "summary": "E-commerce Website"
     },
     "date": "Jan 2023",
-    "roles": [
-      "UI/UX Designer",
-      "Front-End Web Developer"
-    ],
+    "roles": ["UI/UX Designer", "Front-End Web Developer"],
     "links": [
       {
         "type": "web",
@@ -87,10 +109,7 @@
       "summary": "E-commerce Website"
     },
     "date": "Apr 2023",
-    "roles": [
-      "UI/UX Analysis",
-      "Front-End Web Developer"
-    ],
+    "roles": ["UI/UX Analysis", "Front-End Web Developer"],
     "links": [
       {
         "type": "web",
@@ -107,10 +126,7 @@
       "summary": "Personal Portfolio"
     },
     "date": "May 2021",
-    "roles": [
-      "UI/UX Designer",
-      "Full-Stack Web Developer"
-    ],
+    "roles": ["UI/UX Designer", "Full-Stack Web Developer"],
     "links": [
       {
         "type": "web",

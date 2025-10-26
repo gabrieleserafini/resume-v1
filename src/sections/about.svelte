@@ -105,7 +105,7 @@ function section2IntroAnimations() {
 		</div>
 	</div>
 	<div class="profile-image" bind:this={profilePicContainer}>
-		{#await loadImage("assets/imgs/profile-photo.jpeg") then src}
+		{#await loadImage("assets/imgs/profile.JPG") then src}
 			<img src="{src}" bind:this={profilePicture} alt="GsDev's Cover" class="profile-pic">
 		{/await}
 	</div>
@@ -128,6 +128,7 @@ function section2IntroAnimations() {
 					in:maskSlideIn={{ delay: 600 }}>
 					<img src="assets/imgs/svg-icons/react.svg" alt="React js">
 					<img src="assets/imgs/svg-icons/next.svg" alt="Next js">
+					<img src="assets/imgs/svg-icons/typescript.svg" alt="Typescript">
 					<img src="assets/imgs/svg-icons/js.svg" alt="Javascript">
 					<img src="assets/imgs/svg-icons/liquid.svg" alt="Liquid">					
 				</div>
@@ -140,6 +141,7 @@ function section2IntroAnimations() {
 					<img src="assets/imgs/svg-icons/tailwind.svg" alt="tailwind css">
 					<img src="assets/imgs/svg-icons/materialui.svg" alt="material ui">
 					<img src="assets/imgs/svg-icons/bootstrap.svg" alt="bootstrap">
+					<img src="assets/imgs/svg-icons/sass.svg" alt="sass">
 				</div>
 			</li>
 			<li>
@@ -161,6 +163,17 @@ function section2IntroAnimations() {
 					in:maskSlideIn={{ delay: 900 }}>
 					<img src="assets/imgs/svg-icons/figma.svg" alt="figma">
 					<img src="assets/imgs/svg-icons/illustrator.svg" alt="adobe illustrator">
+				</div>
+			</li>
+						<li>
+				<div in:letterSlideIn={{ initDelay: 850 }}>
+					Other
+				</div>
+				<div class="flex-item" 
+					in:maskSlideIn={{ delay: 900 }}>
+					<img src="assets/imgs/svg-icons/docker.svg" alt="docker">
+					<img src="assets/imgs/svg-icons/sanity.svg" alt="sanity">
+					<img src="assets/imgs/svg-icons/aws.svg" alt="aws">
 				</div>
 			</li>
 		</ul>

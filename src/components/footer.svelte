@@ -150,7 +150,7 @@ function introAnimations() {
 
 .footer-wrapper
     width: 100vw
-    background-color: #131314
+    background-color: #000000
     display: flex
     flex-direction: row
     justify-content: space-between

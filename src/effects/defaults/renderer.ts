@@ -31,6 +31,7 @@ export class MeshRenderer {
 
         // Set Renderer
         this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+        this.renderer.outputColorSpace = THREE.SRGBColorSpace;
         this.renderer.setSize(this.dimensions.width, this.dimensions.height); // Set canvas size
         this.renderer.setPixelRatio(window.devicePixelRatio); // Ensures image textures are not blurred.
         this.container.appendChild(this.renderer.domElement); // Append canvas to container
