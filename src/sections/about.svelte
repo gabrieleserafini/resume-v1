@@ -92,7 +92,7 @@ function section2IntroAnimations() {
 		</h1>
 		<div bind:this={paragraph}>
 			<p class="paragraph">
-				I'm a front end web developer from Italy. I specialize in designing and developing web experiences<br><br>I work with Drop, a e-business organization and other company to create beautiful, responsive, and scalable web products tailor-made for them.
+				I'm a front end web developer from Italy. I specialize in designing and developing web experiences<br><br>I work to create beautiful, responsive, and scalable web products tailor-made for them.
 			</p>
 		</div>
 		<div class="social-button-wrapper">
@@ -137,10 +137,9 @@ function section2IntroAnimations() {
 					Style
 				</div>
 				<div class="flex-item" in:maskSlideIn={{ delay: 700 }}>
-					<img src="assets/imgs/svg-icons/sass.svg" alt="sass">
-					<img src="assets/imgs/svg-icons/bootstrap.svg" alt="bootstrap">
 					<img src="assets/imgs/svg-icons/tailwind.svg" alt="tailwind css">
 					<img src="assets/imgs/svg-icons/materialui.svg" alt="material ui">
+					<img src="assets/imgs/svg-icons/bootstrap.svg" alt="bootstrap">
 				</div>
 			</li>
 			<li>
@@ -148,10 +147,10 @@ function section2IntroAnimations() {
 					Back-end
 				</div>
 				<div class="flex-item" in:maskSlideIn={{ delay: 800 }}>
-					<img src="assets/imgs/svg-icons/firebase.svg" alt="firebase">
 					<img src="assets/imgs/svg-icons/nodejs.svg" alt="node js">
-					<img src="assets/imgs/svg-icons/php.svg" alt="php">
 					<img src="assets/imgs/svg-icons/mysql.svg" alt="graphQL">
+					<img src="assets/imgs/svg-icons/firebase.svg" alt="firebase">
+					<img src="assets/imgs/svg-icons/php.svg" alt="php">
 				</div>
 			</li>
 			<li>
@@ -160,9 +159,8 @@ function section2IntroAnimations() {
 				</div>
 				<div class="flex-item" 
 					in:maskSlideIn={{ delay: 900 }}>
-					<img src="assets/imgs/svg-icons/illustrator.svg" alt="adobe illustrator">
 					<img src="assets/imgs/svg-icons/figma.svg" alt="figma">
-					<img src="assets/imgs/svg-icons/invision.svg" alt="invision">
+					<img src="assets/imgs/svg-icons/illustrator.svg" alt="adobe illustrator">
 				</div>
 			</li>
 		</ul>
